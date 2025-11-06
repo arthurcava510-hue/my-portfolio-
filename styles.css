@@ -1,0 +1,265 @@
+/* Shared styles for all pages */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a0040 0%, #390068 65%, #120037 100%);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+/* Container with glassmorphism effect */
+.container {
+  width: 150%;
+  max-width: 1000px;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  box-shadow: 0 0 40px #7e3fff;
+  padding: 200px 500px;
+  position: relative;
+}
+
+/* Navigation */
+nav {
+  position: absolute;
+  top: 50px;
+  right: 40px;
+  display: flex;
+  gap: 30px;
+  font-weight: 500;
+  font-size: 1rem;
+  user-select: none;
+  z-index: 10;
+}
+
+nav a {
+  color: #bbb;
+  text-decoration: none;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+nav a.active,
+nav a:hover {
+  color: white;
+  border-bottom-color: white;
+}
+
+/* Home Page Styles */
+.home-layout {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.home-left {
+  flex: 1;
+  max-width: 480px;
+}
+
+.home-left h1 {
+  font-weight: 700;
+  font-size: 2.8rem;
+  margin-bottom: 8px;
+  text-shadow: 0 0 12px #a56fff;
+}
+
+.home-left h2 {
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: #a381f7;
+  margin-bottom: 18px;
+  text-transform: capitalize;
+  text-shadow: 0 0 10px #a56fff;
+}
+
+.home-left p {
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 28px;
+  color: #d7cfffdd;
+  filter: drop-shadow(0 0 1.5px #a56fff88);
+}
+
+/* Download CV button */
+.btn-download {
+  background-color: white;
+  color: #581db6;
+  font-weight: 600;
+  padding: 12px 30px;
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 0 18px #b788ff;
+  margin-bottom: 24px;
+  display: inline-block;
+  user-select: none;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-download:hover {
+  background-color: #b788ff;
+  color: white;
+  box-shadow: 0 0 35px #b788ff;
+}
+
+/* Social icons */
+.social-icons {
+  display: flex;
+  gap: 18px;
+}
+
+.social-icons a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid #b788ff;
+  color: #b788ff;
+  font-size: 18px;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+  user-select: none;
+}
+
+.social-icons a:hover {
+  background-color: #b788ff;
+  color: white;
+  box-shadow: 0 0 18px #b788ff;
+}
+
+/* Profile image container */
+.profile-pic-wrapper {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  box-shadow: 0 0 25px 4px #caa4ffcc;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: radial-gradient(circle at center, #7d52ff 15%, transparent 70%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  filter: drop-shadow(0 0 8px #b788ff);
+}
+
+.profile-pic-wrapper img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #1a0040;
+  border: 3px solid transparent;
+}
+
+/* Achievements Page */
+.achievements-layout {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.achievements-layout h1 {
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: center;
+  text-shadow: 0 0 12px #a56fff;
+}
+
+.achievement-list {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.achievement-list li {
+  background: rgba(185, 134, 255, 0.3);
+  margin-bottom: 15px;
+  padding: 18px 22px;
+  border-radius: 10px;
+  font-weight: 500;
+  box-shadow: 0 0 15px #caa4ffaa;
+  transition: transform 0.3s ease;
+}
+
+.achievement-list li:hover {
+  transform: translateX(8px);
+}
+
+/* Documentation Page */
+.documentation-layout {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.documentation-layout h1 {
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-align: center;
+  text-shadow: 0 0 12px #a56fff;
+}
+
+.documentation-section {
+  margin-bottom: 25px;
+}
+
+.documentation-section h2 {
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #a381f7;
+  text-shadow: 0 0 10px #a56fff;
+}
+
+.documentation-section pre {
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 12px;
+  padding: 15px;
+  overflow-x: auto;
+  font-family: monospace;
+  font-size: 0.9rem;
+  color: #b788ff;
+  box-shadow: 0 0 12px #b788ff88;
+  white-space: pre-wrap;
+}
+
+/* Responsive */
+@media (max-width: 720px) {
+  .container {
+    padding: 30px 25px;
+  }
+
+  nav {
+    position: static;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+
+  .home-layout {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .profile-pic-wrapper {
+    width: 160px;
+    height: 160px;
+  }
+
+  .profile-pic-wrapper img {
+    width: 140px;
+    height: 140px;
+  }
+}
